@@ -1,0 +1,10 @@
+# Daily scoring run at 06:15 UTC. flock stops a slow run overlapping the next one.
+# Install for the service user:  sudo crontab -u leadscoring deploy/crontab.example
+SHELL=/bin/bash
+CRON_TZ=UTC
+LS_HOME=/opt/lead-scoring
+
+15 6 * * * cd /opt/lead-scoring && flock -n /tmp/lead-scoring.lock .venv/bin/lead-scoring score --mode real --log-file logs/lead-scoring.jsonl --log-level WARNING >> logs/cron.out 2>&1
+
+# Weekly: prune JSON logs older than 30 days.
+0 7 * * 1 find /opt/lead-scoring/logs -name '*.jsonl' -mtime +30 -delete

@@ -1,0 +1,131 @@
+# Scoring rules. Edit weights, thresholds and patterns here; no code changes needed.
+# Every score stores a hash of this file, so you can tell which rules produced it.
+
+version: 1
+
+# Relative weight of each signal. They are normalised, so they need not sum to 100.
+weights:
+  icp_fit: 30
+  paid_media: 25
+  hiring: 15
+  funding: 15
+  seniority: 15
+
+# A signal "fires" (and is named in the reason) when its strength reaches this value.
+fire_threshold: 0.5
+
+# Score cut-offs (0-100). Tier A >= A, tier B >= B, otherwise C.
+tiers:
+  A: 75
+  B: 50
+
+# A company that misses any ICP criterion is capped at tier B, however strong
+# its other signals are.
+tier_a_requires_full_icp: true
+
+# How unavailable or skipped signals count:
+#   zero        - they score 0 (conservative, default)
+#   renormalize - they are left out and the remaining weights are scaled up
+missing_signal_policy: zero
+
+icp:
+  employees: { min: 100, max: 2000 }
+  industries: [apps, marketplaces, e-commerce, lead gen, saas]
+  industry_aliases:
+    ecommerce: e-commerce
+    e commerce: e-commerce
+    online retail: e-commerce
+    dtc: e-commerce
+    lead generation: lead gen
+    software: saas
+    software as a service: saas
+    b2b saas: saas
+    mobile apps: apps
+    consumer apps: apps
+    marketplace: marketplaces
+  # ISO country codes, or group names defined below.
+  countries: [US, UK, EU, AU]
+  country_groups:
+    UK: [GB, UK]
+    EU: [AT, BE, BG, HR, CY, CZ, DK, EE, FI, FR, DE, GR, HU, IE, IT, LV, LT, LU,
+         MT, NL, PL, PT, RO, SK, SI, ES, SE]
+  # How the three ICP criteria combine into the ICP signal strength.
+  sub_weights: { employees: 0.4, industry: 0.4, country: 0.2 }
+  # Paid data sources are only queried for companies at or above this ICP strength.
+  min_strength_for_paid_checks: 0.6
+
+paid_media:
+  min_active_ads: 1
+  strength_both: 1.0   # live on Meta AND Google
+  strength_one: 0.6    # live on one of them
+
+hiring:
+  role_keywords:
+    - performance marketing
+    - growth marketing
+    - growth marketer
+    - paid social
+    - paid search
+    - paid media
+    - ppc
+    - user acquisition
+    - demand generation
+    - acquisition marketing
+    - marketing manager
+    - head of growth
+    - head of marketing
+  exclude_keywords: [intern, internship, sales development, product marketing]
+  full_credit_roles: 2
+
+funding:
+  window_months: 18
+  full_credit_months: 12   # full credit up to 12 months, linear decay to 0 at 18
+  qualifying_rounds: [pre-seed, seed, series a, series b, series c, series d, series e,
+                      growth, venture, private equity]
+
+seniority:
+  # Applied before matching: lower-case text is rewritten with these replacements.
+  normalise:
+    vice president: vp
+    v.p.: vp
+    "&": and
+    chief marketing officer: cmo
+    chief growth officer: cgo
+    sr.: senior
+  # Exclusions win over the ladder: "Assistant to the CMO" is not the CMO.
+  exclude_patterns:
+    - '\bassistant\b'
+    - '\bto the\b'
+    - '\bintern\b'
+    - '\bcoordinator\b'
+    - '\bformer\b'
+    - '\bex[- ]'
+    - '\bassociate\b'
+    - '\badvisor\b'
+    - '\bproduct marketing\b'
+  # Decision makers only. First matching rung wins.
+  ladder:
+    - level: c_suite
+      strength: 1.0
+      patterns: ['\bcmo\b', '\bcgo\b']
+    - level: vp
+      strength: 0.9
+      patterns: ['\bvp\b.*\b(marketing|growth|performance|acquisition)\b',
+                 '\b(svp|evp)\b.*\b(marketing|growth)\b']
+    - level: head
+      strength: 0.85
+      patterns: ['\bhead of (growth|performance|marketing|paid|acquisition)\b']
+
+costs:
+  # Estimated USD per company lookup. Values are assumptions; set them to your contract.
+  per_lookup_usd:
+    meta_ads: 0.0      # Meta Ad Library API: free with an access token
+    google_ads: 0.015  # Ads Transparency Center via a SERP API (no official API)
+    hiring: 0.0        # Greenhouse / Lever / Ashby public job-board APIs: free
+    funding: 0.08      # Funding database API (Crunchbase-style), per-lookup estimate
+  # A paid batch above this needs Telegram approval before it runs.
+  approval_threshold_usd: 1.00
+  # Hard ceiling per UTC day. Batches that would exceed it are refused outright.
+  daily_budget_usd: 10.00
+  # Unanswered approval requests are treated as "do not spend" after this long.
+  approval_timeout_seconds: 900

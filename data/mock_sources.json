@@ -1,0 +1,389 @@
+{
+  "brightloop.example": {
+    "meta_ads": {
+      "active_ads": 14
+    },
+    "google_ads": {
+      "active_ads": 6
+    },
+    "jobs": [
+      {
+        "title": "Senior Performance Marketing Manager"
+      },
+      {
+        "title": "Paid Social Specialist"
+      },
+      {
+        "title": "Backend Engineer"
+      }
+    ],
+    "funding": {
+      "round_type": "Series B",
+      "announced_on": "2026-06-02",
+      "amount_usd": 32000000
+    }
+  },
+  "cartwheel-market.example": {
+    "meta_ads": {
+      "active_ads": 22
+    },
+    "google_ads": {
+      "active_ads": 9
+    },
+    "jobs": [
+      {
+        "title": "Growth Marketing Manager"
+      },
+      {
+        "title": "Data Analyst"
+      }
+    ],
+    "funding": {
+      "round_type": "Series C",
+      "announced_on": "2026-02-18",
+      "amount_usd": 60000000
+    }
+  },
+  "lumenapps.example": {
+    "meta_ads": {
+      "active_ads": 8
+    },
+    "google_ads": {
+      "active_ads": 0
+    },
+    "jobs": [
+      {
+        "title": "User Acquisition Manager"
+      },
+      {
+        "title": "Paid Media Lead"
+      },
+      {
+        "title": "Performance Marketing Manager"
+      }
+    ],
+    "funding": {
+      "round_type": "Seed",
+      "announced_on": "2026-09-01",
+      "amount_usd": 4000000
+    }
+  },
+  "parcelnest.example": {
+    "meta_ads": {
+      "active_ads": 31
+    },
+    "google_ads": {
+      "active_ads": 12
+    },
+    "jobs": [
+      {
+        "title": "Warehouse Supervisor"
+      }
+    ],
+    "funding": {
+      "round_type": "Series B",
+      "announced_on": "2025-09-20",
+      "amount_usd": 28000000
+    }
+  },
+  "leadharbor.example": {
+    "meta_ads": {
+      "active_ads": 0
+    },
+    "google_ads": {
+      "active_ads": 4
+    },
+    "jobs": [
+      {
+        "title": "PPC Specialist"
+      },
+      {
+        "title": "Demand Generation Manager"
+      }
+    ]
+  },
+  "fernway.example": {
+    "meta_ads": {
+      "active_ads": 17
+    },
+    "google_ads": {
+      "active_ads": 5
+    },
+    "jobs": [
+      {
+        "title": "Acquisition Marketing Lead"
+      }
+    ],
+    "funding": {
+      "round_type": "Series A",
+      "announced_on": "2026-04-11",
+      "amount_usd": 15000000
+    }
+  },
+  "quillstack.example": {
+    "meta_ads": {
+      "active_ads": 11
+    },
+    "google_ads": {
+      "active_ads": 7
+    },
+    "jobs": [
+      {
+        "title": "Growth Marketer"
+      },
+      {
+        "title": "Marketing Manager, EMEA"
+      }
+    ]
+  },
+  "orbitcart.example": {
+    "meta_ads": {
+      "active_ads": 9
+    },
+    "google_ads": {
+      "active_ads": 3
+    },
+    "jobs": [
+      {
+        "title": "Performance Marketing Manager"
+      },
+      {
+        "title": "Paid Search Manager"
+      }
+    ],
+    "funding": {
+      "round_type": "Seed",
+      "announced_on": "2026-07-15",
+      "amount_usd": 3000000
+    }
+  },
+  "tidepool-health.example": {
+    "meta_ads": {
+      "active_ads": 6
+    },
+    "google_ads": {
+      "active_ads": 2
+    },
+    "jobs": [
+      {
+        "title": "Growth Marketing Lead"
+      }
+    ],
+    "funding": {
+      "round_type": "Series A",
+      "announced_on": "2026-03-03",
+      "amount_usd": 12000000
+    }
+  },
+  "hopscale.example": {
+    "meta_ads": {
+      "active_ads": 4
+    },
+    "google_ads": {
+      "active_ads": 0
+    },
+    "jobs": [
+      {
+        "title": "Customer Success Manager"
+      }
+    ]
+  },
+  "nimbletrail.example": {
+    "meta_ads": {
+      "active_ads": 0
+    },
+    "google_ads": {
+      "active_ads": 0
+    },
+    "jobs": [
+      {
+        "title": "Marketing Manager"
+      }
+    ],
+    "funding": {
+      "round_type": "Series A",
+      "announced_on": "2025-08-10",
+      "amount_usd": 9000000
+    }
+  },
+  "pinecrest-leads.example": {
+    "meta_ads": {
+      "active_ads": 5
+    },
+    "google_ads": {
+      "active_ads": 3
+    },
+    "jobs": [
+      {
+        "title": "Sales Development Representative"
+      }
+    ]
+  },
+  "velvetbox.example": {
+    "meta_ads": {
+      "active_ads": 40
+    },
+    "google_ads": {
+      "active_ads": 18
+    },
+    "jobs": [
+      {
+        "title": "Paid Social Manager"
+      },
+      {
+        "title": "Performance Marketing Lead"
+      }
+    ]
+  },
+  "gridline.example": {
+    "meta_ads": {
+      "active_ads": 3
+    },
+    "google_ads": {
+      "active_ads": 2
+    },
+    "jobs": [
+      {
+        "title": "Demand Generation Specialist"
+      }
+    ]
+  },
+  "snapquote.example": {
+    "meta_ads": {
+      "active_ads": 7
+    },
+    "google_ads": {
+      "error": "permanent"
+    },
+    "jobs": [
+      {
+        "title": "Growth Marketing Manager"
+      }
+    ]
+  },
+  "driftwood-stays.example": {
+    "meta_ads": {
+      "active_ads": 12
+    },
+    "google_ads": {
+      "error": "transient",
+      "fail_times": 1,
+      "value": {
+        "active_ads": 4
+      }
+    },
+    "jobs": []
+  },
+  "copperleaf-legal.example": {
+    "meta_ads": {
+      "active_ads": 2
+    },
+    "google_ads": {
+      "active_ads": 1
+    },
+    "jobs": []
+  },
+  "stonebridge-logistics.example": {
+    "meta_ads": {
+      "active_ads": 5
+    },
+    "google_ads": {
+      "active_ads": 2
+    },
+    "jobs": [
+      {
+        "title": "Marketing Manager"
+      }
+    ],
+    "funding": {
+      "round_type": "Series D",
+      "announced_on": "2026-01-20",
+      "amount_usd": 80000000
+    }
+  },
+  "mapleworks.example": {
+    "meta_ads": {
+      "active_ads": 1
+    },
+    "google_ads": {
+      "active_ads": 0
+    },
+    "jobs": []
+  },
+  "quietharbor.example": {
+    "meta_ads": {
+      "active_ads": 0
+    },
+    "google_ads": {
+      "active_ads": 0
+    },
+    "jobs": [
+      {
+        "title": "iOS Engineer"
+      }
+    ],
+    "funding": {
+      "round_type": "Series A",
+      "announced_on": "2024-10-01",
+      "amount_usd": 7000000
+    }
+  },
+  "bluefinch-market.example": {
+    "meta_ads": {
+      "active_ads": 0
+    },
+    "google_ads": {
+      "active_ads": 0
+    },
+    "jobs": [],
+    "funding": {
+      "round_type": "Series A",
+      "announced_on": "2025-05-20",
+      "amount_usd": 6000000
+    }
+  },
+  "kitewell.example": {
+    "meta_ads": {
+      "active_ads": 9
+    },
+    "google_ads": {
+      "active_ads": 4
+    },
+    "jobs": []
+  },
+  "ember-oak.example": {
+    "meta_ads": {
+      "active_ads": 3
+    },
+    "google_ads": {
+      "active_ads": 0
+    },
+    "jobs": []
+  },
+  "sundial-software.example": {
+    "meta_ads": {
+      "active_ads": 0
+    },
+    "google_ads": {
+      "active_ads": 0
+    },
+    "jobs": [
+      {
+        "title": "Marketing Manager, APAC"
+      }
+    ]
+  },
+  "tallgrass-apps.example": {
+    "meta_ads": {
+      "active_ads": 6
+    },
+    "google_ads": {
+      "active_ads": 0
+    },
+    "jobs": [
+      {
+        "title": "Marketing Intern"
+      }
+    ]
+  }
+}

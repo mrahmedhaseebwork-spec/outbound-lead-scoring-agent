@@ -1,0 +1,20 @@
+[Unit]
+Description=Outbound lead scoring run
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=leadscoring
+Group=leadscoring
+WorkingDirectory=/opt/lead-scoring
+Environment=LS_HOME=/opt/lead-scoring
+EnvironmentFile=/opt/lead-scoring/config/.env
+ExecStart=/opt/lead-scoring/.venv/bin/lead-scoring score --mode real --log-file /opt/lead-scoring/logs/lead-scoring.jsonl --log-level WARNING
+# Approval waits can last up to approval_timeout_seconds; leave headroom.
+TimeoutStartSec=2h
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/lead-scoring/state /opt/lead-scoring/logs /opt/lead-scoring/out

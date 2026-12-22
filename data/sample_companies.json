@@ -1,0 +1,497 @@
+[
+  {
+    "id": "cmp-001",
+    "name": "Brightloop",
+    "domain": "brightloop.example",
+    "industry": "SaaS",
+    "employee_count": 420,
+    "country": "US",
+    "hubspot_id": "9100137",
+    "contacts": [
+      {
+        "name": "Dana Whitfield",
+        "title": "VP Marketing",
+        "email": "dana@brightloop.example"
+      },
+      {
+        "name": "Leo Carr",
+        "title": "Marketing Coordinator",
+        "email": "leo@brightloop.example"
+      }
+    ],
+    "careers_board": "greenhouse:brightloop",
+    "meta_page_id": null,
+    "crunchbase_permalink": "brightloop"
+  },
+  {
+    "id": "cmp-002",
+    "name": "Cartwheel Market",
+    "domain": "cartwheel-market.example",
+    "industry": "Marketplaces",
+    "employee_count": 880,
+    "country": "GB",
+    "hubspot_id": "9100274",
+    "contacts": [
+      {
+        "name": "Imogen Shaw",
+        "title": "Chief Marketing Officer",
+        "email": "imogen@cartwheel-market.example"
+      }
+    ],
+    "careers_board": "greenhouse:cartwheelmarket",
+    "meta_page_id": null,
+    "crunchbase_permalink": "cartwheel-market"
+  },
+  {
+    "id": "cmp-003",
+    "name": "Lumen Apps",
+    "domain": "lumenapps.example",
+    "industry": "Mobile Apps",
+    "employee_count": 150,
+    "country": "DE",
+    "hubspot_id": "9100411",
+    "contacts": [
+      {
+        "name": "Jonas Weber",
+        "title": "Head of Growth",
+        "email": "jonas@lumenapps.example"
+      }
+    ],
+    "careers_board": "greenhouse:lumenapps",
+    "meta_page_id": null,
+    "crunchbase_permalink": "lumenapps"
+  },
+  {
+    "id": "cmp-004",
+    "name": "Parcelnest",
+    "domain": "parcelnest.example",
+    "industry": "E-commerce",
+    "employee_count": 1200,
+    "country": "AU",
+    "hubspot_id": "9100548",
+    "contacts": [
+      {
+        "name": "Mia Tran",
+        "title": "Head of Performance",
+        "email": "mia@parcelnest.example"
+      }
+    ],
+    "careers_board": "greenhouse:parcelnest",
+    "meta_page_id": null,
+    "crunchbase_permalink": "parcelnest"
+  },
+  {
+    "id": "cmp-005",
+    "name": "Leadharbor",
+    "domain": "leadharbor.example",
+    "industry": "Lead Generation",
+    "employee_count": 260,
+    "country": "US",
+    "hubspot_id": "9100685",
+    "contacts": [
+      {
+        "name": "Grant Ellison",
+        "title": "CMO",
+        "email": "grant@leadharbor.example"
+      }
+    ],
+    "careers_board": "greenhouse:leadharbor",
+    "meta_page_id": null,
+    "crunchbase_permalink": "leadharbor"
+  },
+  {
+    "id": "cmp-006",
+    "name": "Fernway Commerce",
+    "domain": "fernway.example",
+    "industry": "ecommerce",
+    "employee_count": 640,
+    "country": "NL",
+    "hubspot_id": "9100822",
+    "contacts": [
+      {
+        "name": "Sanne de Vries",
+        "title": "Vice President, Growth",
+        "email": "sanne@fernway.example"
+      },
+      {
+        "name": "Pieter Bos",
+        "title": "Assistant to the VP Growth",
+        "email": "pieter@fernway.example"
+      }
+    ],
+    "careers_board": "greenhouse:fernway",
+    "meta_page_id": null,
+    "crunchbase_permalink": "fernway"
+  },
+  {
+    "id": "cmp-007",
+    "name": "Quillstack",
+    "domain": "quillstack.example",
+    "industry": "B2B SaaS",
+    "employee_count": 1900,
+    "country": "IE",
+    "hubspot_id": "9100959",
+    "contacts": [
+      {
+        "name": "Aoife Byrne",
+        "title": "Head of Marketing",
+        "email": "aoife@quillstack.example"
+      }
+    ],
+    "careers_board": "greenhouse:quillstack",
+    "meta_page_id": null,
+    "crunchbase_permalink": "quillstack"
+  },
+  {
+    "id": "cmp-008",
+    "name": "Orbitcart",
+    "domain": "orbitcart.example",
+    "industry": "E-commerce",
+    "employee_count": 90,
+    "country": "US",
+    "hubspot_id": "9101096",
+    "contacts": [
+      {
+        "name": "Tess Morgan",
+        "title": "CMO",
+        "email": "tess@orbitcart.example"
+      }
+    ],
+    "careers_board": "greenhouse:orbitcart",
+    "meta_page_id": null,
+    "crunchbase_permalink": "orbitcart"
+  },
+  {
+    "id": "cmp-009",
+    "name": "Tidepool Health",
+    "domain": "tidepool-health.example",
+    "industry": "Healthtech",
+    "employee_count": 350,
+    "country": "US",
+    "hubspot_id": "9101233",
+    "contacts": [
+      {
+        "name": "Ravi Menon",
+        "title": "VP of Marketing",
+        "email": "ravi@tidepool-health.example"
+      }
+    ],
+    "careers_board": "greenhouse:tidepoolhealth",
+    "meta_page_id": null,
+    "crunchbase_permalink": "tidepool-health"
+  },
+  {
+    "id": "cmp-010",
+    "name": "Hopscale",
+    "domain": "hopscale.example",
+    "industry": "SaaS",
+    "employee_count": 300,
+    "country": "US",
+    "hubspot_id": "9101370",
+    "contacts": [
+      {
+        "name": "Nora Kim",
+        "title": "VP Marketing",
+        "email": "nora@hopscale.example"
+      }
+    ],
+    "careers_board": "greenhouse:hopscale",
+    "meta_page_id": null,
+    "crunchbase_permalink": "hopscale"
+  },
+  {
+    "id": "cmp-011",
+    "name": "Nimbletrail",
+    "domain": "nimbletrail.example",
+    "industry": "Marketplace",
+    "employee_count": 520,
+    "country": "FR",
+    "hubspot_id": "9101507",
+    "contacts": [
+      {
+        "name": "Camille Laurent",
+        "title": "Head of Growth",
+        "email": "camille@nimbletrail.example"
+      }
+    ],
+    "careers_board": "greenhouse:nimbletrail",
+    "meta_page_id": null,
+    "crunchbase_permalink": "nimbletrail"
+  },
+  {
+    "id": "cmp-012",
+    "name": "Pinecrest Leads",
+    "domain": "pinecrest-leads.example",
+    "industry": "Lead Gen",
+    "employee_count": 180,
+    "country": "GB",
+    "hubspot_id": "9101644",
+    "contacts": [
+      {
+        "name": "Oliver Hart",
+        "title": "Marketing Coordinator",
+        "email": "oliver@pinecrest-leads.example"
+      },
+      {
+        "name": "Amy Lowe",
+        "title": "Assistant to the CMO",
+        "email": "amy@pinecrest-leads.example"
+      }
+    ],
+    "careers_board": "greenhouse:pinecrestleads",
+    "meta_page_id": null,
+    "crunchbase_permalink": "pinecrest-leads"
+  },
+  {
+    "id": "cmp-013",
+    "name": "Velvetbox",
+    "domain": "velvetbox.example",
+    "industry": "E-commerce",
+    "employee_count": 2400,
+    "country": "US",
+    "hubspot_id": "9101781",
+    "contacts": [
+      {
+        "name": "Marcus Reid",
+        "title": "Chief Marketing Officer",
+        "email": "marcus@velvetbox.example"
+      }
+    ],
+    "careers_board": "greenhouse:velvetbox",
+    "meta_page_id": null,
+    "crunchbase_permalink": "velvetbox"
+  },
+  {
+    "id": "cmp-014",
+    "name": "Gridline",
+    "domain": "gridline.example",
+    "industry": "SaaS",
+    "employee_count": 750,
+    "country": "CA",
+    "hubspot_id": "9101918",
+    "contacts": [
+      {
+        "name": "Hannah Lewis",
+        "title": "Head of Performance Marketing",
+        "email": "hannah@gridline.example"
+      }
+    ],
+    "careers_board": "greenhouse:gridline",
+    "meta_page_id": null,
+    "crunchbase_permalink": "gridline"
+  },
+  {
+    "id": "cmp-015",
+    "name": "Snapquote",
+    "domain": "snapquote.example",
+    "industry": "Apps",
+    "employee_count": 130,
+    "country": "AU",
+    "hubspot_id": "9102055",
+    "contacts": [
+      {
+        "name": "Ben Fraser",
+        "title": "VP Growth",
+        "email": "ben@snapquote.example"
+      }
+    ],
+    "careers_board": "greenhouse:snapquote",
+    "meta_page_id": null,
+    "crunchbase_permalink": "snapquote"
+  },
+  {
+    "id": "cmp-016",
+    "name": "Driftwood Stays",
+    "domain": "driftwood-stays.example",
+    "industry": "Marketplaces",
+    "employee_count": 340,
+    "country": "ES",
+    "hubspot_id": "9102192",
+    "contacts": [
+      {
+        "name": "Lucia Romero",
+        "title": "Director of Marketing",
+        "email": "lucia@driftwood-stays.example"
+      }
+    ],
+    "careers_board": "greenhouse:driftwoodstays",
+    "meta_page_id": null,
+    "crunchbase_permalink": "driftwood-stays"
+  },
+  {
+    "id": "cmp-017",
+    "name": "Copperleaf Legal",
+    "domain": "copperleaf-legal.example",
+    "industry": "Legal Services",
+    "employee_count": 60,
+    "country": "US",
+    "hubspot_id": "9102329",
+    "contacts": [
+      {
+        "name": "Edward Price",
+        "title": "Managing Partner",
+        "email": "edward@copperleaf-legal.example"
+      }
+    ],
+    "careers_board": "greenhouse:copperleaflegal",
+    "meta_page_id": null,
+    "crunchbase_permalink": "copperleaf-legal"
+  },
+  {
+    "id": "cmp-018",
+    "name": "Stonebridge Logistics",
+    "domain": "stonebridge-logistics.example",
+    "industry": "Logistics",
+    "employee_count": 3000,
+    "country": "US",
+    "hubspot_id": "9102466",
+    "contacts": [
+      {
+        "name": "Karen Doyle",
+        "title": "Head of Marketing",
+        "email": "karen@stonebridge-logistics.example"
+      }
+    ],
+    "careers_board": "greenhouse:stonebridgelogistics",
+    "meta_page_id": null,
+    "crunchbase_permalink": "stonebridge-logistics"
+  },
+  {
+    "id": "cmp-019",
+    "name": "Mapleworks",
+    "domain": "mapleworks.example",
+    "industry": "SaaS",
+    "employee_count": 45,
+    "country": "CA",
+    "hubspot_id": null,
+    "contacts": [
+      {
+        "name": "Sam Patel",
+        "title": "CMO",
+        "email": "sam@mapleworks.example"
+      }
+    ],
+    "careers_board": "greenhouse:mapleworks",
+    "meta_page_id": null,
+    "crunchbase_permalink": "mapleworks"
+  },
+  {
+    "id": "cmp-020",
+    "name": "Quietharbor",
+    "domain": "quietharbor.example",
+    "industry": "Apps",
+    "employee_count": 400,
+    "country": "US",
+    "hubspot_id": "9102740",
+    "contacts": [
+      {
+        "name": "Jade Collins",
+        "title": "Product Marketing Manager",
+        "email": "jade@quietharbor.example"
+      }
+    ],
+    "careers_board": "greenhouse:quietharbor",
+    "meta_page_id": null,
+    "crunchbase_permalink": "quietharbor"
+  },
+  {
+    "id": "cmp-021",
+    "name": "Bluefinch Market",
+    "domain": "bluefinch-market.example",
+    "industry": "Marketplaces",
+    "employee_count": 210,
+    "country": "GB",
+    "hubspot_id": "9102877",
+    "contacts": [
+      {
+        "name": "Isla Grant",
+        "title": "Head of Growth",
+        "email": "isla@bluefinch-market.example"
+      }
+    ],
+    "careers_board": "greenhouse:bluefinchmarket",
+    "meta_page_id": null,
+    "crunchbase_permalink": "bluefinch-market"
+  },
+  {
+    "id": "cmp-022",
+    "name": "Kitewell",
+    "domain": "kitewell.example",
+    "industry": "Lead Gen",
+    "employee_count": 1100,
+    "country": "BR",
+    "hubspot_id": "9103014",
+    "contacts": [
+      {
+        "name": "Thiago Alves",
+        "title": "Marketing Specialist",
+        "email": "thiago@kitewell.example"
+      }
+    ],
+    "careers_board": "greenhouse:kitewell",
+    "meta_page_id": null,
+    "crunchbase_permalink": "kitewell"
+  },
+  {
+    "id": "cmp-023",
+    "name": "Ember & Oak Goods",
+    "domain": "ember-oak.example",
+    "industry": "Online Retail",
+    "employee_count": 95,
+    "country": "PT",
+    "hubspot_id": "9103151",
+    "contacts": [
+      {
+        "name": "Rita Sousa",
+        "title": "Marketing Specialist",
+        "email": "rita@ember-oak.example"
+      }
+    ],
+    "careers_board": "greenhouse:emberoak",
+    "meta_page_id": null,
+    "crunchbase_permalink": "ember-oak"
+  },
+  {
+    "id": "cmp-024",
+    "name": "Sundial Software",
+    "domain": "sundial-software.example",
+    "industry": "Software",
+    "employee_count": 1500,
+    "country": "JP",
+    "hubspot_id": null,
+    "contacts": [
+      {
+        "name": "Kenta Mori",
+        "title": "VP Marketing",
+        "email": "kenta@sundial-software.example"
+      }
+    ],
+    "careers_board": "greenhouse:sundialsoftware",
+    "meta_page_id": null,
+    "crunchbase_permalink": "sundial-software"
+  },
+  {
+    "id": "cmp-025",
+    "name": "Tallgrass Apps",
+    "domain": "tallgrass-apps.example",
+    "industry": "Consumer Apps",
+    "employee_count": 600,
+    "country": "US",
+    "hubspot_id": "9103425",
+    "contacts": [
+      {
+        "name": "Rob Steele",
+        "title": "Former CMO, Advisor",
+        "email": "rob@tallgrass-apps.example"
+      },
+      {
+        "name": "Liz Park",
+        "title": "Marketing Intern",
+        "email": "liz@tallgrass-apps.example"
+      }
+    ],
+    "careers_board": "greenhouse:tallgrassapps",
+    "meta_page_id": null,
+    "crunchbase_permalink": "tallgrass-apps"
+  }
+]
